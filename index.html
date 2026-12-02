@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sketchpad - Canvas Drawing App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sketchpad</h1>
+  <p class="subtitle">Draw freehand, lines, rectangles and circles.</p>
+
+  <div class="app">
+    <div class="toolbar">
+
+      <div class="group" role="group" aria-label="Tools">
+        <span class="group-label">Shape</span>
+        <button class="tool active" data-tool="pen" title="Freehand pen">&#9998; Pen</button>
+        <button class="tool" data-tool="line" title="Draw a straight line">&#9585; Line</button>
+        <button class="tool" data-tool="rect" title="Draw a rectangle">&#9645; Rectangle</button>
+        <button class="tool" data-tool="circle" title="Draw a circle from its center">&#9711; Circle</button>
+        <button class="tool" data-tool="eraser" title="Erase parts of the drawing">&#9003; Erase</button>
+      </div>
+
+      <div class="group">
+        <label class="group-label" for="color">Color</label>
+        <input type="color" id="color" value="#4f46e5">
+      </div>
+
+      <div class="group">
+        <label class="group-label" for="width">Line width</label>
+        <input type="range" id="width" min="1" max="40" value="4">
+        <span class="width-value" id="widthValue">4 px</span>
+      </div>
+
+      <div class="group">
+        <label class="fill-option"><input type="checkbox" id="fill"> Fill shapes</label>
+      </div>
+
+      <div class="group">
+        <button id="undo" title="Undo last action">&#8630; Undo</button>
+        <button id="save" title="Download as PNG">&#11015; Save</button>
+        <button id="clear" class="danger" title="Clear the whole canvas">&#128465; Clear Canvas</button>
+      </div>
+
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="canvas" width="1000" height="600"></canvas>
+      <p class="status" id="status">Tool: Pen</p>
+    </div>
+  </div>
+
+  <footer>Designed by Santosh Kumaran S</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
